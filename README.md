@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gabriel
 
-I'm a Systems Analysis and Development student (3rd semester of 4) passionate about programming and software development.  
+I have a degree in Systems Analysis and Development, and i'm passionate about programming and software development.  
 Currently focused on learning and building practical projects using C and web technologies.
 
 🎮 Interested in game systems, logic and gameplay  
